@@ -1,0 +1,13 @@
+# Patient feedback service. Pinned to the versions verified with the tests
+# (Python 3.14), matching cdss-scheduling where shared.
+fastapi==0.141.1
+uvicorn[standard]==0.53.0
+pydantic==2.13.5
+python-dotenv==1.2.3
+openai==3.17.0
+httpx==0.28.1
+apscheduler==3.11.1
+# Windows has no system timezone database without this
+tzdata==2026.4
+# Tests: see the root README.md
+pytest==9.1.1

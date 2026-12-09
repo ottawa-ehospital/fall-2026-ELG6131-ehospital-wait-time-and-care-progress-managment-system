@@ -1,0 +1,20 @@
+# Backend dependencies for the CDSS project.
+# Pinned to the versions the code and tests were verified against
+# (Python 3.14). Unpinned installs had already crossed breaking major
+# versions, e.g. bcrypt 5 rejects passwords over 72 bytes.
+fastapi==0.141.1
+uvicorn[standard]==0.53.0
+pydantic==2.13.5
+openai==3.17.0
+python-dotenv==1.2.3
+bcrypt==5.0.0
+PyJWT==2.14.0
+python-dateutil==2.9.0.post0
+# eHospital database API client and voice_session.py
+httpx==0.28.1
+# Windows has no system IANA timezone database, so Python's zoneinfo
+# cannot resolve names like 'UTC' or 'America/Toronto' without this.
+# Required on Windows; harmless on Mac and Linux.
+tzdata==2026.4
+# Tests: see the root README.md
+pytest==9.1.1

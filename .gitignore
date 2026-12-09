@@ -1,0 +1,36 @@
+# Secrets: never commit. Each project has a .env.example to copy from.
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / frontend build output
+node_modules/
+.next/
+build/
+*.tsbuildinfo
+
+# Generated or local-only
+graphify-out/
+archive/
+patient-feedback/backend/.last_prescription_scan
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Care agent progress (local)
+care-agent/.agent_state.json
+care-agent/.agent_state.json.tmp
+
+# Emails saved instead of sent (no SMTP configured, or demo addresses)
+cdss-scheduling/backend/.outbox/
+
+# Demo cleanup baseline (database/demo_cleanup.py)
+database/.demo_baseline.json

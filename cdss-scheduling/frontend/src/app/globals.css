@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* The UI is designed light-only. A dark-mode block here set body text to
+   near-white, which made the chat header invisible on the white card. */
+:root {
+  --background: #f9fafb;
+  --foreground: #171717;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
